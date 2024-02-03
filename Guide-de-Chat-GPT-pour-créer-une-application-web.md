@@ -1,5 +1,3 @@
-# Guide de l'application web
-
 Créer une application web implique plusieurs étapes, et voici un guide général que vous pouvez suivre pour organiser votre projet universitaire. Assurez-vous de bien comprendre les exigences spécifiques de votre projet et adaptez ce guide en conséquence.
 
 ## Comprendre les exigences du projet :
