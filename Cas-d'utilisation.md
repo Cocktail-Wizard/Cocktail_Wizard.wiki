@@ -26,19 +26,165 @@
 ![image](https://github.com/Vianpyro/Cocktail_Wizard/assets/94920218/ddca08e3-8ed9-481c-9a4c-5408e3d72292)
 
 # Description des CU
+
 ## Deconnexion
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Connection
+
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Gerer son profile
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ### Changer son mot de passe
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ### Changer son nom d'utilisateur
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ### Changer d'adresse courriel
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Rechercher dans gallerie
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Rechercher dans "Mon Bar"
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Gerer "Mon Bar"
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ### Lister ses ingredients
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Creer une publication
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Aimer une publication
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Editer une publication
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Supprimer une publication
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Commenter sur une publication
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
 ## Supprimer un commentaire
+| Description | |
+|:---|---:|
+|Acteurs |   |
+|Declencheur| |
+|Precondition|   |
+|Postcondition|   |
+|Resultat|   |
+|Scenario principal|   |
+|Scenario alternatif|   |
