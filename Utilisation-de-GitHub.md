@@ -1,4 +1,4 @@
-# Utilisation des branches `develop` et `main`
+# Gestion des branches
 
 Pour notre projet, nous suivons une approche de gestion de versions basée sur deux branches principales : `develop` et `main`. Voici comment nous utilisons ces branches :
 
