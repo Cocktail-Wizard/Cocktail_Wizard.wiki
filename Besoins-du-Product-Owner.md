@@ -9,7 +9,7 @@ L'application cible les adultes intéressés par la découverte et le partage de
 
 # Utilisateurs Finaux
 
-Des adultes amateurs de cocktails souhaitant découvrir de nouvelles recettes et partager leurs propres créations.
+Des adultes amateurs de cocktails souhaitant découvrir et partager de nouvelles recettes et partager leurs propres créations.
 
 # Fonctionnalités Clés
 
