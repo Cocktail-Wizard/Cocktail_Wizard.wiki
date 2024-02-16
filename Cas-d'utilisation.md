@@ -3,12 +3,16 @@
 1. Deconnexion
 2. Connection
 3. Gerer son profile
+
     3a. Changer son mot de passe
+
     3b. Changer son nom d'utilisateur
+
     3c. Changer d'adresse courriel
 4. Rechercher dans gallerie
 5. Rechercher dans "Mon Bar"
 6. Gerer "Mon Bar"
+
     6a. Lister ses ingredients
 7. Creer une publication
 8. Aimer une publication
